@@ -38,7 +38,7 @@ app.use(errorHandler);
 
 // ── Start ────────────────────────────────────────────────────────────
 app.listen(config.port, () => {
-  console.log(`GTDC server listening on port ${config.port} (${config.nodeEnv})`);
+  console.log(`GTD server listening on port ${config.port} (${config.nodeEnv})`);  
 });
 
 module.exports = app;
