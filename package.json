@@ -1,5 +1,5 @@
 {
-  "name": "gtdc-server",
+  "name": "gtd-server",
   "version": "1.0.0",
   "description": "GTD (Getting Things Done) server — RESTful API for managing inbox, projects, next actions, and contexts",
   "main": "src/index.js",

@@ -1,4 +1,4 @@
-# GTDC Server
+# GTD Server
 
 RESTful API server for a Getting Things Done (GTD) productivity system. Manages an inbox for capturing thoughts, projects, next actions, and contexts/locations.
 
@@ -27,7 +27,7 @@ npm install
 cp .env.example .env
 
 # Create the database
-sudo -u postgres createdb gtdc
+sudo -u postgres createdb gtd
 
 # Run migrations
 npm run migrate
