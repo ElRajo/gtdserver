@@ -14,4 +14,12 @@ module.exports = {
     secret: process.env.JWT_SECRET,
     expiresIn: process.env.JWT_EXPIRES_IN || '7d',
   },
+  ai: {
+    anthropicApiKey: process.env.ANTHROPIC_API_KEY,
+    model: process.env.AI_MODEL || 'claude-haiku-4-20250414',
+    maxTokens: parseInt(process.env.AI_MAX_TOKENS, 10) || 4096,
+  },
+  tavily: {
+    apiKey: process.env.TAVILY_API_KEY,
+  },
 };

@@ -12,6 +12,8 @@ const inboxRoutes = require('./routes/inbox');
 const projectRoutes = require('./routes/projects');
 const actionRoutes = require('./routes/actions');
 const contextRoutes = require('./routes/contexts');
+const referenceDocRoutes = require('./routes/referenceDocs');
+const suggestionRoutes = require('./routes/suggestions');
 
 const app = express();
 
@@ -32,6 +34,8 @@ app.use('/api/inbox', authenticate, inboxRoutes);
 app.use('/api/projects', authenticate, projectRoutes);
 app.use('/api/actions', authenticate, actionRoutes);
 app.use('/api/contexts', authenticate, contextRoutes);
+app.use('/api/projects', authenticate, referenceDocRoutes);
+app.use('/api/projects', authenticate, suggestionRoutes);
 
 // ── Error handling ───────────────────────────────────────────────────
 app.use(errorHandler);
